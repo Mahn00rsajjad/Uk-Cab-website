@@ -1,0 +1,244 @@
+remember this code: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UK Cab & Minibus</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1503393969543-b1f7f5dc4074?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      color: white;
+      padding: 5rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(30, 58, 138, 0.7);
+    }
+    .hero-content {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+      z-index: 1;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      background-color: #ff6f61;
+      color: white;
+      padding: 0.8rem 2rem;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    main {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: 4rem;
+    }
+    h2 {
+      font-size: 2rem;
+      color: #1e3a8a;
+      margin-bottom: 1.5rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .service {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+    .service h3 {
+      color: #ff6f61;
+      margin-bottom: 0.8rem;
+    }
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+    form label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 0.6rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    .contact {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .contact p {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">UK Cab & Minibus</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#booking">Book</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Reliable Cab & Minibus Services Across the UK</h1>
+    <p>Group transport, airport pickups, or city travel — we’ve got you covered.</p>
+    <a href="#booking" class="btn">Book Now</a>
+  </div>
+</section>
+
+<main>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Private Cab Hire</h3>
+        <p>For quick city trips or personal travel, our cab service is always ready.</p>
+      </div>
+      <div class="service">
+        <h3>Minibus Hire</h3>
+        <p>Travel comfortably in groups with our 7-16 seater minibuses.</p>
+      </div>
+      <div class="service">
+        <h3>Airport Transfers</h3>
+        <p>On-time pickups and drop-offs at all major UK airports.</p>
+      </div>
+      <div class="service">
+        <h3>Event Transport</h3>
+        <p>Weddings, conferences, and more — we handle group event logistics.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>Book Your Ride</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="pickup">Pickup Address</label>
+      <input type="text" id="pickup" name="pickup" required>
+
+      <label for="destination">Destination</label>
+      <input type="text" id="destination" name="destination" required>
+
+      <label for="date">Date & Time</label>
+      <input type="datetime-local" id="date" name="date" required>
+
+      <label for="passengers">Number of Passengers</label>
+      <select id="passengers" name="passengers" required>
+        <option value="">Select</option>
+        <option value="1-2">1-2</option>
+        <option value="3-6">3-6</option>
+        <option value="7-16">7-16</option>
+      </select>
+
+      <label for="vehicle">Vehicle Type</label>
+      <select id="vehicle" name="vehicle" required>
+        <option value="">Select</option>
+        <option value="cab">Cab</option>
+        <option value="minibus">Minibus</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p>📞 Phone: <a href="tel:+441234567890">+44 1234 567 890</a></p>
+      <p>✉️ Email: <a href="mailto:info@ukcabminibus.co.uk">info@ukcabminibus.co.uk</a></p>
+      <p>📍 Serving: All major UK cities & airports</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2025 UK Cab & Minibus. All rights reserved.
+</footer>
+
+</body>
+</html>
